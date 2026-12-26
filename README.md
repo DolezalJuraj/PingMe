@@ -4,7 +4,7 @@ A small Windows utility that monitors your internet latency and notifies you whe
 
 ##Screenshot
 
-![PingMe screenshot](images/screenshot.png)
+<img src="images/screenshot.png" alt="PingMe screenshot" width="350">
 
 ## Download
 
