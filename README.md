@@ -2,6 +2,10 @@
 
 A small Windows utility that monitors your internet latency and notifies you when it **drops below** a threshold you choose. Handy for waiting until a laggy connection becomes usable again.
 
+##Screenshot
+
+![PingMe screenshot](images/screenshot.png)
+
 ## Download
 
 **[⬇ Download PingMe.exe (v1.0)](https://github.com/DolezalJuraj/PingMe/releases/download/v1.0/PingMe.exe)**
