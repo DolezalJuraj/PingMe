@@ -2,7 +2,7 @@
 
 A small Windows utility that monitors your internet latency and notifies you when it **drops below** a threshold you choose. Handy for waiting until a laggy connection becomes usable again.
 
-##Screenshot
+## Screenshot
 
 <img src="images/screenshot.png" alt="PingMe screenshot" width="350">
 
