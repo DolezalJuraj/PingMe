@@ -186,7 +186,7 @@ class PingMeApp:
 
         tk.Label(
             status_frame,
-            text="Last latency\nmeasured:",
+            text="Last avg latency\nmeasured:",
             font=("Arial", 13, "bold"),
             bg="white",
             fg="#444444",
@@ -323,7 +323,6 @@ class PingMeApp:
                         op, val_str = match.group(1), match.group(2)
                         val = 0 if op == "<" else int(val_str)
                         samples.append(val)
-                        self._set_latency(val)
                         self._set_status(f"Sampling ({len(samples)} hits, last {val}ms)...")
 
                     if time.monotonic() >= deadline:
